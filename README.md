@@ -2,7 +2,7 @@
 
 An NLP project that classifies Amazon customer reviews of the **Samsung Galaxy M12** as **Positive**, **Neutral** or **Negative**, and shows *which product aspects* (camera, battery, display, etc.) customers are happy or unhappy about. The results are deployed as an interactive **Streamlit** web app.
 
-> **Live demo:** _add your Streamlit Cloud URL here_
+> **Live demo:** https://p728-sentiment-analysis-avinashdale.streamlit.app/
 
 ---
 
