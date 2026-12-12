@@ -82,7 +82,7 @@ def aspect_table(df):
     return pd.DataFrame(rows).sort_values("Mentions", ascending=False)
 
 
-@st.cache_data
+@st.cache_resource
 def eda_figures():
     from collections import Counter
     from sklearn.feature_extraction.text import TfidfVectorizer
@@ -100,7 +100,7 @@ def eda_figures():
     plt.tight_layout()
     return f1, f2
 
-@st.cache_data
+@st.cache_resource
 def model_report():
     from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score
     from sklearn.pipeline import Pipeline
